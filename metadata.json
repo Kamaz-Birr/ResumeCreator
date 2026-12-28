@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Resume Studio",
+  "description": "An editorial resume builder with live US Letter and A4 preview, ATS-friendly templates, local draft saving, and instant PDF printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
